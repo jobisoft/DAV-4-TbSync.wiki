@@ -5,4 +5,4 @@ General
 FAQ
 - [Troubleshooting](Troubleshooting-(Exchange-ActiveSync))
 
-<- [back to the TbSync wiki](https://github.com/jobisoft/TbSync/wiki)
+[&#x21E6; go back to the TbSync wiki](https://github.com/jobisoft/TbSync/wiki)
