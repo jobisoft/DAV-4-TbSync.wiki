@@ -1,6 +1,6 @@
 General
-- [About]
-- [Download & Install](Found-a-bug%3F)
+- [About]()
+- [Download & Install](Download-&-install-instructions)
 - [TbSync Wiki](https://github.com/jobisoft/TbSync/wiki)
 
 FAQ
