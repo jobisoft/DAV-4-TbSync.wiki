@@ -1,6 +1,6 @@
 Welcome to the wiki pages of the CalDAV & CardDAV provider for TbSync.
 
-**Looking for downloads?** There is actually no need to download this Add-on manually (except if you want to use beta or older versions), because TbSync will automatically guide you to the most recent version of this Add-On, if you want to add CalDAV & CardDAV accounts.
+**Looking for downloads?** There is actually no need to download this Add-On manually (except if you want to use beta or older versions), because TbSync will automatically guide you to the most recent version of this Add-On, if you want to add CalDAV & CardDAV accounts.
 
 ![](https://raw.githubusercontent.com/jobisoft/DAV-4-TbSync/master/screenshots/install.png)
 
