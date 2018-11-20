@@ -1,10 +1,16 @@
-Welcome to the DAV-4-TbSync wiki!
+## What is this ?
+
+...
 
 ## How to download stable releases?
 
 You can download the latest [stable](https://addons.thunderbird.net/thunderbird/downloads/latest/dav-4-tbsync/addon-986258-latest.xpi) release directly from the official Thunderbird Add-On repository at *addons.thunderbird.net* (a.k.a. ATN). Once installed, Thunderbird will automatically update the Add-On as soon as a new stable release has been reviewed by Thunderbird staff and has been published on ATN.
 
 ATN also hosts a list of [older stable releases](https://addons.thunderbird.net/de/thunderbird/addon/dav-4-tbsync/versions/), but it is not recommended to use any of those.
+
+**However**: There is actually no need to download this Add-on manually (except if you want to use beta or older versions), because TbSync will install this Add-On for you, if you want to add CalDAV & CardDAV accounts.
+
+
 
 ## How to download the latest beta release?
 
