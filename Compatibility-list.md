@@ -1,8 +1,9 @@
 DAV-4-TbSync is known to work with the following service providers:
-* fruux.com
-* gmx.de
-* posteo.de
-* mailbox.org
+* fruux.com (https://dav.fruux.com)
+* gmx.de (https://carddav.gmx.net & https://caldav.gmx.net)
+* yahoo.com (https://carddav.address.yahoo.com)
+* posteo.de (https://posteo.de:8843)
+* mailbox.org (https://dav.mailbox.org)
 
 Furthermore, DAV-4-TbSync is known to work with the following server systems:
 * sabre/dav
