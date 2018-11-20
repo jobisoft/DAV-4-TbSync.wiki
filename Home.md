@@ -1,8 +1,8 @@
 Welcome to the wiki pages of the CalDAV & CardDAV provider for TbSync.
 
-**Looking for downloads?** There is actually no need to download this Add-on manually (except if you want to use beta or older versions), because TbSync will install this Add-On for you, if you want to add CalDAV & CardDAV accounts.
+**Looking for downloads?** There is actually no need to download this Add-on manually (except if you want to use beta or older versions), because TbSync will automatically guide you to the most recent version of this Add-On, if you want to add CalDAV & CardDAV accounts.
 
-
+![](https://raw.githubusercontent.com/jobisoft/DAV-4-TbSync/master/screenshots/install.png)
 
 You can download the latest [stable](https://addons.thunderbird.net/thunderbird/downloads/latest/dav-4-tbsync/addon-986258-latest.xpi) release directly from the official Thunderbird Add-On repository at *addons.thunderbird.net* (a.k.a. ATN). Once installed, Thunderbird will automatically update the Add-On as soon as a new stable release has been reviewed by Thunderbird staff and has been published on ATN.
 
