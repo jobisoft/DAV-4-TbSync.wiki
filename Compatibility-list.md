@@ -1,4 +1,4 @@
-DAV-4-TbSync is known to work with the following service providers:
+DAV-4-TbSync is known to work with the following service providers (if the given server URLs are used):
 * fruux.com (https://dav.fruux.com)
 * gmx.de (https://carddav.gmx.net & https://caldav.gmx.net)
 * yahoo.com (https://carddav.address.yahoo.com)
