@@ -2,6 +2,6 @@ Thunderbird has problems connecting to the same server authenticating with diffe
 
 *extensions.dav4tbsync.addCredentialsToUrl = true*
 
-to activate this behaviour. If this still does not work for you, also set
+to activate this behavior. If this still does not work for you, also set
 
 *network.cookie.cookieBehavior = 1*
