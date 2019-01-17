@@ -4,8 +4,8 @@ Open the advanced config options of Thunderbird and set
 
 *extensions.dav4tbsync.addCredentialsToUrl = true*
 
-to activate this behavior. If this still does not work for you, also set
+to activate this behavior. You probably also need to set
 
 *network.cookie.cookieBehavior = 1*
 
-After that restart TB and disable and re-enable your TbSync account.
+After changing these settings, please restart TB and disable and re-enable your TbSync account.
