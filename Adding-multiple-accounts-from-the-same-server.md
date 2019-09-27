@@ -32,4 +32,4 @@ In that case, Lightning will not allow to add the same calendar twice (even with
 extensions.dav4tbsync.enforceUniqueCalendarUrls = true
 ```
 
-TbSync will add a unique id to the end of the url.
+TbSync will add a unique id to the end of the url. That option is currently only supported in [TbSync Beta](https://github.com/jobisoft/TbSync/wiki/Get-the-latest-TbSync-version#beta-release-channel).
