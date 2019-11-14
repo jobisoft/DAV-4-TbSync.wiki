@@ -4,6 +4,7 @@ The DAV provider supports a few service providers out-of-the box (no need to kno
 * yahoo.com
 * gmx.net
 * gmx.com
+* [mailfence.com](https://www.mailfence.com) (via automatic configuration)
 
 It also supports the following service providers using the following URLs:
 * posteo.de (CalDAV: posteo.de:8443 / CardDAV: posteo.de:8843)
